@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Lock Touch</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <section class="panel">
+        <div class="brand">
+          <div class="mark"></div>
+          <div>
+            <h1>Lock Touch</h1>
+            <p data-i18n="brandSubtitle">Mobile Auth Control</p>
+          </div>
+          <button id="languageToggle" type="button" class="action-button lock-button">中文 / EN</button>
+        </div>
+
+        <div id="feedbackBanner" class="feedback-banner" aria-live="polite"></div>
+
+        <form id="tokenForm" class="token-form">
+          <label for="tokenInput" data-i18n="accessToken">访问 Token</label>
+          <div>
+            <input id="tokenInput" autocomplete="off" />
+            <button id="saveTokenButton" type="submit" data-i18n="save">保存</button>
+          </div>
+        </form>
+
+        <div class="status-grid" aria-live="polite">
+          <div class="status-card">
+            <span data-i18n="pcStatus">电脑状态</span>
+            <strong id="lockState">已锁定</strong>
+          </div>
+          <div class="status-card">
+            <span data-i18n="connectionStatus">连接状态</span>
+            <strong id="connectionState">未连接</strong>
+          </div>
+          <div class="status-card">
+            <span data-i18n="powerProtection">电源保护</span>
+            <strong id="powerState">允许睡眠</strong>
+          </div>
+          <div class="status-card">
+            <span data-i18n="phoneConnection">手机连接</span>
+            <strong id="phoneState">手机未连接</strong>
+          </div>
+        </div>
+
+        <div class="actions">
+          <button id="unlockButton" class="action-button unlock-button" type="button">
+            <span class="pulse"></span>
+            <span data-i18n="unlockPc">解锁电脑</span>
+          </button>
+          <button id="lockButton" class="action-button lock-button" type="button">
+            <span data-i18n="lockPc">锁定电脑</span>
+          </button>
+        </div>
+
+        <div class="telemetry">
+          <div>
+            <span>Session</span>
+            <strong id="sessionId">--</strong>
+          </div>
+          <div>
+            <span data-i18n="disconnectTimeout">断开超时</span>
+            <strong id="disconnectTimeout">300s</strong>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="./app.js"></script>
+  </body>
+</html>

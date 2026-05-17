@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+build/
+dist/
+
+logs/
+data/
+
+*.spec.bak
+Thumbs.db
+Desktop.ini
+Q
